@@ -1,0 +1,8 @@
+# Python Virtual Environment
+venv/
+*.pyc
+__pycache__/
+
+# Django specific
+*.sqlite3
+.DS_Store
